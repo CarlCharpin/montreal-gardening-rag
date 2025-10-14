@@ -65,3 +65,5 @@ urllib3==2.4.0
 uvicorn==0.34.2
 websocket-client==1.8.0
 wsproto==1.2.0
+pytest==8.3.2
+pytest-mock==3.14.0
